@@ -178,6 +178,14 @@ After installing `nvm`, open a new terminal.
 
 **Command 1 – Install and select Node.js 24**
 ```bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.42.0/install.sh | bash
+
+source ~/.bashrc
+
+command -v nvm
+
+
+
 nvm install 24
 ```
 ```bash
